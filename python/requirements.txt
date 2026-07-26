@@ -1,0 +1,2 @@
+snowflake-connector-python>=3.18,<4
+cryptography>=43,<46
